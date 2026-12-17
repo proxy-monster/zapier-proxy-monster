@@ -26,6 +26,7 @@ module.exports = {
   version: require('./package.json').version,
   platformVersion: require('zapier-platform-core').version,
   authentication,
+  flags: { cleanInputData: false },
   beforeRequest: [addAuth],
   afterResponse: [handleErrors],
   triggers: { [serviceTrigger.key]: serviceTrigger },

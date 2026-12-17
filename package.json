@@ -1,6 +1,6 @@
 {
   "name": "zapier-proxy-monster",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zapier integration for proxy.monster: buy and manage residential, ISP, datacenter and IPv6 proxies",
   "main": "index.js",
   "scripts": {

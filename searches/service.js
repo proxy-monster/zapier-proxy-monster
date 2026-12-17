@@ -9,7 +9,7 @@ module.exports = {
   },
   operation: {
     inputFields: [
-      { key: 'id', label: 'Service ID' },
+      { key: 'id', label: 'Service', dynamic: 'service.id.label', helpText: 'Pick a service, or leave empty and search by external reference.' },
       { key: 'external_ref', label: 'External Reference' },
     ],
     perform: async (z, bundle) => {

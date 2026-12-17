@@ -26,3 +26,7 @@ API docs: https://github.com/proxy-monster/docs
 ## License
 
 MIT
+
+## Use it in Zapier
+
+The integration is in beta on Zapier. Join it with this link: https://zapier.com/developer/public-invite/253550/e66b7943e1e895b12bf80e67d443128c/
